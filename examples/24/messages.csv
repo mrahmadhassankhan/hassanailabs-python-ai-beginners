@@ -1,0 +1,13 @@
+id,text,label
+1,I was charged twice for my order this month.,billing
+2,My parcel still has not arrived.,shipping
+3,I forgot my password and cannot log in.,account
+4,Do you have this jacket in blue?,other
+5,Please send me the invoice for March.,billing
+6,The tracking page shows no update for five days.,shipping
+7,How do I change the email address on my account?,account
+8,The box arrived wet and the lamp is broken. I want my money back.,billing
+9,Can I pick a different size after ordering?,other
+10,Your app keeps signing me out.,account
+11,When will my order ship?,shipping
+12,Is your shop open on Sundays?,other

@@ -1,0 +1,6 @@
+# files the examples create when you run them
+notes.txt
+settings.json
+questions.csv
+chat-history.json
+docs/

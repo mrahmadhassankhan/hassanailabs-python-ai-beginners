@@ -1,0 +1,1 @@
+A list keeps values in order. You can append, sort and slice a list.

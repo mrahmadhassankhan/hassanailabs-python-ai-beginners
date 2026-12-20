@@ -1,0 +1,5 @@
+# Packages for the lessons that need them (lesson 12 shows how to install them in a virtual environment).
+requests>=2.32
+python-dotenv>=1.0
+pytest>=8.0
+google-genai>=1.0

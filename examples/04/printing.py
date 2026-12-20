@@ -1,0 +1,7 @@
+print("AI", "is", "fun")
+print("AI", "is", "fun", sep="-")
+print("2026", "12", "19", sep="/")
+print("Loading", end="")
+print("...", end="")
+print(" done")
+print("Hi {}, you use {}.".format("Sara", "Python"))

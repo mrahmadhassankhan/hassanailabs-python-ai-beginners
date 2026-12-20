@@ -1,0 +1,13 @@
+Learning to program is less about talent and more about habits. People who keep going usually write a little code often, instead of a lot of code once a month. Short, regular practice keeps ideas fresh.
+
+The first habit is to read error messages slowly. Beginners often see red text and panic. But the last line of a traceback usually says exactly what went wrong, and the lines above it say where. Reading them is a skill, and it grows quickly.
+
+The second habit is to make programs small before making them big. A program that prints one line is easy to fix. A program of five hundred lines that has never been run is not. Run your code after every few lines, so every new error is close to the change that caused it.
+
+The third habit is to explain your code out loud. When you describe each line to someone else, or even to an empty room, you notice the step you skipped. Many bugs disappear in the middle of a sentence.
+
+The fourth habit is to keep a notes file. Write down the commands you forget, the errors you fixed and how you fixed them. After a few weeks, that file becomes your personal manual, and you search it more than the internet.
+
+The fifth habit is to build something you care about. Exercises teach the rules, but a project gives you reasons to learn. A tiny tool that saves you five minutes a day will teach you more than a long list of tutorials.
+
+Finally, be patient with yourself. Everyone who writes code well today once wrote code that did not work. The difference is that they kept going, one small program at a time.

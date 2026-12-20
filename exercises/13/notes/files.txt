@@ -1,0 +1,1 @@
+Use with open to read a file. The with block closes the file for you.
